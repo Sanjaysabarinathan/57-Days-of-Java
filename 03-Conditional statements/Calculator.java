@@ -34,7 +34,7 @@ public class Calculator {
                     result = num1 / num2;
                     System.out.println(result);
                 } else {
-                    System.out.println("Cannot divide by zero");
+                    System.out.println("Error: Cannot divide by zero");
                 }
                 break;
 
@@ -43,12 +43,12 @@ public class Calculator {
                     result = num1 % num2;
                     System.out.println(num1 + " % " + num2 + " = " + result);
                 } else {
-                    System.out.println("Cannot perform modulus by zero");
+                    System.out.println("Error: Cannot perform modulus by zero");
                 }
                 break;
 
             default:
-                System.out.println("Invalid operator");
+                System.out.println("Error: Invalid operator");
                 break;
         }
 
