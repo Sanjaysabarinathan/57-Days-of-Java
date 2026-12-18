@@ -9,5 +9,6 @@ public class OddOrEven {
         } else {
             System.out.println("Odd");
         }
+        sc.close();
     }
 }
