@@ -38,6 +38,7 @@ Welcome to my 57-day Java learning journey! This repository documents my daily p
 | 02 | 18 Dec 2026 | Conditional statements | Completed |
 | 03 | 19 Dec 2026 | Looping Statements and Mathematical Logic | Completed |
 | 04 | 20 Dec 2026 | Pattern Printing and Nested Loops | Completed |
+| 05 | 22 Dec 2026 | 1D Arrays and Searching Techniques | Completed |
 
 ## 🛠️ Tools & Technologies
 
